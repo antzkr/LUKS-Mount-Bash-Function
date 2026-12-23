@@ -1,6 +1,6 @@
 # LUKS Mount Bash Function
 
-Version 14 - With keyfile support, visual improvements & filesystem integrity check on mount
+Version 18 - Fix path expansion, keyfile reset, close-path discovery, sudo ownership, fsck safety, multi-container state, allow relative paths, visual tidy up and welcome banner, & corrected display on unmount errors.
 
 
 # PURPOSE
@@ -38,7 +38,7 @@ Add these entries to your **.bashrc** in your home directory with your favorite 
 
 Also add the following to your **.bash_aliases** in your home directory. Create aliases file if it does not exist (eg. nano ~/.bash_aliases):
 
-    aliases cont-open='cont'
+    aliases cont-open='cont_open'
     aliases cont-close='cont_close'
 
 Finally, download (or copy) **.bash_functions** file to your home directory. You may need to rename the function (some web browsers add .txt extension when downloading). Make executable and source in bash:
