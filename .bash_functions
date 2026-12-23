@@ -119,7 +119,7 @@ _real_user() {
 ###########################
 # Open container function #
 ###########################
-cont-open() {
+cont_open() {
     # Expand relative paths from tilde
     expand_tilde "$1" "$2"
 
